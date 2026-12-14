@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manuel Ruiz Botella — AI Scientist &amp; ML Research Engineer</title>
+  <meta name="description" content="Manuel Ruiz Botella — AI Scientist and ML Research Engineer. Molecular generative diffusion (Nature Machine Intelligence), RLHF/GRPO alignment, multimodal MS/MS contrastive learning (QuadCoMS), and production clinical AI." />
+  <meta property="og:title" content="Manuel Ruiz Botella — AI Scientist &amp; ML Research Engineer" />
+  <meta property="og:description" content="First-author Nature Machine Intelligence and Chemical Engineering Journal. Constrained graph diffusion, RLHF/GRPO, multimodal contrastive learning, and 3.5 years of production clinical ML." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div id="progress-bar" class="progress-bar" aria-hidden="true"></div>
+
+  <!-- ======================== HEADER ======================== -->
+  <header class="site-header">
+    <div class="container nav-row">
+      <a href="#top" class="brand">
+        Manuel Ruiz Botella <span>/ AI &amp; ML</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#trajectory">Trajectory</a>
+        <a href="#work">Research &amp; Systems</a>
+        <a href="#publications">Publications</a>
+        <a href="#index">Stack &amp; Honors</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-controls">
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Switch color theme">Dark</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ======================== HERO ======================== -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="availability-line">
+              <span class="avail-dot" aria-hidden="true"></span>
+              <span>Available from January 2027 · PhD thesis submitted (defense: 8 March 2027)</span>
+            </div>
+
+            <h1 class="hero-name">Manuel Ruiz Botella</h1>
+            <p class="hero-subtitle">AI Scientist &amp; ML Research Engineer · Molecular AI &amp; Production Systems</p>
+
+            <p class="hero-bio">
+              I design and ship machine learning systems across <strong>small-molecule discovery</strong> and <strong>clinical medicine</strong>. Trained in Computer Engineering, Biotechnology, and Data Science (MSc), with a PhD in AI applied to chemistry at SEES:lab (URV). Over the last four years I led the modeling, MareNostrum 5 HPC training, expert evaluation, and deployment of constrained graph diffusion, RLHF/GRPO alignment, and multimodal mass-spectrometry models, with first-author publications in <em>Nature Machine Intelligence</em> and <em>Chemical Engineering Journal</em>. Previously, I spent 3.5 years building and operating real-time clinical ML systems used daily inside a public hospital ICU.
+            </p>
+
+            <div class="hero-links">
+              <a href="#work" class="text-link accent">Selected Work ↓</a>
+              <a href="https://github.com/manurubo" target="_blank" rel="noopener noreferrer" class="text-link">GitHub ↗</a>
+              <a href="https://linkedin.com/in/manuel-ruiz-botella-925177185" target="_blank" rel="noopener noreferrer" class="text-link">LinkedIn ↗</a>
+              <a href="https://orcid.org/0000-0003-3531-3915" target="_blank" rel="noopener noreferrer" class="text-link">ORCID ↗</a>
+              <a href="https://cocograph.seeslab.net" target="_blank" rel="noopener noreferrer" class="text-link">CoCoGraph Demo ↗</a>
+              <button type="button" class="text-link copy-email-btn" data-email="manuel.ruiz.botella@gmail.com">Copy Email</button>
+            </div>
+          </div>
+
+          <aside class="portrait-col" aria-label="Portrait and location">
+            <div class="portrait-frame">
+              <!-- Save your LinkedIn photo as web/assets/avatar.jpg to display automatically -->
+              <img src="assets/avatar.jpg" alt="Manuel Ruiz Botella" onerror="this.style.display='none'" />
+              <div class="portrait-placeholder" aria-hidden="true">
+                <span class="portrait-monogram">MRB</span>
+                <span class="portrait-note">PhD · Molecular AI<br/>SEES:lab · URV</span>
+              </div>
+            </div>
+            <div class="portrait-meta">
+              <div><strong>Location</strong> · Barcelona, Spain</div>
+              <div><strong>Mode</strong> · On-site, hybrid, remote</div>
+              <div><strong>Languages</strong> · ES · CA · EN (C1)</div>
+            </div>
+          </aside>
+        </div>
+
+        <div class="ledger" aria-label="Key verified metrics">
+          <div class="ledger-item">
+            <div class="ledger-num">12</div>
+            <div class="ledger-label">Peer-reviewed articles (+2 in prep)</div>
+          </div>
+          <div class="ledger-item">
+            <div class="ledger-num">341</div>
+            <div class="ledger-label">Citations · h-index 9 (Dec 2026)</div>
+          </div>
+          <div class="ledger-item">
+            <div class="ledger-num">8.2M</div>
+            <div class="ledger-label">Open synthetic molecules (Zenodo)</div>
+          </div>
+          <div class="ledger-item">
+            <div class="ledger-num">3.5 yrs</div>
+            <div class="ledger-label">Real-time hospital ICU ML in prod</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== TRAJECTORY / DUAL-TRACK TIMELINE ======================== -->
+    <section id="trajectory" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">01 / Trajectory</div>
+          <div>
+            <h2 class="section-title">Parallel tracks in engineering, science, and production.</h2>
+            <p class="section-desc">
+              A proportional view of my academic formation, hospital MLOps, and PhD research from 2014 to 2027. Select any span to inspect concrete deliverables and outcomes.
+            </p>
+          </div>
+        </div>
+
+        <div class="gantt-wrap">
+          <div class="gantt-header">
+            <span class="gantt-hint">Click any span to inspect details · 2014–2027</span>
+            <div class="gantt-legend">
+              <span><i class="swatch" style="background: var(--track-edu)"></i>Degrees &amp; Teaching</span>
+              <span><i class="swatch" style="background: var(--track-clin)"></i>Clinical AI (ICU)</span>
+              <span><i class="swatch" style="background: var(--track-mol)"></i>Molecular AI (PhD)</span>
+              <span><i class="swatch" style="background: var(--track-next)"></i>Available Jan 2027</span>
+            </div>
+          </div>
+
+          <!-- Mobile compact selector -->
+          <div class="mobile-timeline-tabs" role="tablist" aria-label="Select career milestone">
+            <button class="mobile-tl-btn" data-phase="bsc" type="button">2014–19 Dual BSc</button>
+            <button class="mobile-tl-btn" data-phase="bioinf" type="button">2017–19 Bioinf.</button>
+            <button class="mobile-tl-btn" data-phase="icu" type="button">2019–23 ICU ML</button>
+            <button class="mobile-tl-btn" data-phase="msc" type="button">2020–22 MSc</button>
+            <button class="mobile-tl-btn" data-phase="teach" type="button">2022–26 Teaching</button>
+            <button class="mobile-tl-btn active" data-phase="phd" type="button">2023–26 PhD</button>
+            <button class="mobile-tl-btn" data-phase="next" type="button">Jan 2027 →</button>
+          </div>
+
+          <!-- Desktop proportional dual-track Gantt -->
+          <div class="gantt-chart">
+            <div class="gantt-axis">
+              <div></div>
+              <div class="axis-ticks" aria-hidden="true">
+                <span style="left: 0%">2014</span>
+                <span style="left: 13.8%">2016</span>
+                <span style="left: 27.6%">2018</span>
+                <span style="left: 41.4%">2020</span>
+                <span style="left: 55.2%">2022</span>
+                <span style="left: 69.0%">2024</span>
+                <span style="left: 82.8%">2026</span>
+                <span style="left: 96.5%">2027+</span>
+              </div>
+            </div>
+
+            <div class="gantt-row">
+              <div class="gantt-row-label">Research &amp; Prod</div>
+              <div class="gantt-lane">
+                <button class="gantt-bar" data-phase="bioinf" type="button"
+                  style="left: 24.1%; width: 13.8%; --bar-color: var(--track-edu);">
+                  <span class="gantt-bar-title">Bioinformatician</span>
+                  <span class="gantt-bar-sub">SEES:lab · ITAKA</span>
+                </button>
+                <button class="gantt-bar" data-phase="icu" type="button"
+                  style="left: 39.3%; width: 24.1%; --bar-color: var(--track-clin);">
+                  <span class="gantt-bar-title">Clinical AI, Hospital ICU</span>
+                  <span class="gantt-bar-sub">IISPV · Joan XXIII</span>
+                </button>
+                <button class="gantt-bar active" data-phase="phd" type="button"
+                  style="left: 64.0%; width: 25.3%; --bar-color: var(--track-mol);">
+                  <span class="gantt-bar-title">PhD Molecular AI</span>
+                  <span class="gantt-bar-sub">SEES:lab · MareNostrum 5</span>
+                </button>
+                <button class="gantt-bar" data-phase="next" type="button"
+                  style="left: 90.0%; width: 10.0%; --bar-color: var(--track-next);">
+                  <span class="gantt-bar-title">Jan 2027</span>
+                  <span class="gantt-bar-sub">Open</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="gantt-row">
+              <div class="gantt-row-label">Degrees &amp; Teaching</div>
+              <div class="gantt-lane">
+                <button class="gantt-bar" data-phase="bsc" type="button"
+                  style="left: 4.1%; width: 33.8%; --bar-color: var(--track-edu);">
+                  <span class="gantt-bar-title">Dual BSc: Computer Eng. &amp; Biotechnology</span>
+                  <span class="gantt-bar-sub">URV · 8.16 &amp; 7.87</span>
+                </button>
+                <button class="gantt-bar" data-phase="msc" type="button"
+                  style="left: 42.1%; width: 13.8%; --bar-color: var(--track-edu);">
+                  <span class="gantt-bar-title">MSc Data Sci.</span>
+                  <span class="gantt-bar-sub">UOC · 9.5/10</span>
+                </button>
+                <button class="gantt-bar" data-phase="teach" type="button"
+                  style="left: 56.6%; width: 32.7%; --bar-color: var(--track-edu);">
+                  <span class="gantt-bar-title">University Teaching &amp; UNIR Textbook</span>
+                  <span class="gantt-bar-sub">URV (OS &amp; Python) · 3 BSc Theses</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Selected Milestone Inspector -->
+          <div id="milestone-panel" class="milestone-panel" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== RESEARCH & ENGINEERING SYSTEMS ======================== -->
+    <section id="work" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">02 / Research &amp; Systems</div>
+          <div>
+            <h2 class="section-title">Selected models, evaluations, and production architectures.</h2>
+            <p class="section-desc">
+              Original figures from my PhD thesis and published papers. Click any plate to inspect it at full resolution, or use keyboard arrows in the viewer.
+            </p>
+          </div>
+        </div>
+
+        <div class="work-list">
+
+          <!-- ========== 01: CoCoGraph ========== -->
+          <article class="work-entry">
+            <div>
+              <div class="work-meta">
+                <span class="work-num">01</span>
+                <span class="work-venue">Nature Machine Intelligence (2026)</span>
+                <span>First Author</span>
+              </div>
+              <h3 class="work-title">CoCoGraph: Collaborative Constrained Graph Diffusion</h3>
+              <p class="work-summary">
+                Instead of corrupting molecular graphs with unconstrained noise and asking huge networks to re-learn chemical rules, CoCoGraph noises and denoises exclusively through degree-preserving <strong>double edge swaps</strong>. A GNN diffusion model collaborates with an auxiliary time-estimation network during sampling so every intermediate and final state remains chemically valid by construction.
+              </p>
+
+              <table class="metrics-table" aria-label="CoCoGraph metrics">
+                <tr><th>Chemical validity</th><td>100% by construction</td></tr>
+                <tr><th>Model efficiency</th><td>Up to 10× fewer params vs baselines</td></tr>
+                <tr><th>Novelty &amp; evaluation</th><td>96% novelty · 36-property JS/KL</td></tr>
+                <tr><th>Open release</th><td>8.2M molecules (Zenodo) · MIT code</td></tr>
+              </table>
+
+              <div class="work-stack">PyTorch Geometric · EnhancedGINE · MareNostrum 5 HPC · RDKit · Django</div>
+
+              <div class="work-links">
+                <a href="https://doi.org/10.1038/s42256-026-01229-5" target="_blank" rel="noopener noreferrer" class="text-link accent">Paper ↗</a>
+                <a href="https://github.com/manurubo/CoCoGraph" target="_blank" rel="noopener noreferrer" class="text-link">GitHub ↗</a>
+                <a href="https://cocograph.seeslab.net" target="_blank" rel="noopener noreferrer" class="text-link">Live Web App ↗</a>
+                <a href="https://doi.org/10.5281/zenodo.18939448" target="_blank" rel="noopener noreferrer" class="text-link">Zenodo 8.2M ↗</a>
+              </div>
+            </div>
+
+            <div class="figure-stage" data-plate>
+              <div class="figure-bar">
+                <div class="fig-tabs">
+                  <button class="fig-tab active" type="button"
+                    data-src="assets/figures/cocograph_sampling.png"
+                    data-title="Fig. 3.3 — Collaborative sampling in CoCoGraph (Nature Machine Intelligence, 2026)"
+                    data-caption="Starting from a random valid graph matching C21H30N4O3S, the diffusion and time networks iterate double edge swaps and pick the trajectory state with lowest estimated noise t.">
+                    Collaborative Sampling
+                  </button>
+                  <button class="fig-tab" type="button"
+                    data-src="assets/figures/cocograph_molecules.png"
+                    data-title="Fig. 3.11 — Fifty random molecules from the 8.2M CoCoGraph library"
+                    data-caption="Uniform random draw of 50 molecules from the 8.2M generated database published on Zenodo (100% valid, 96% novel).">
+                    50 Generated Molecules
+                  </button>
+                </div>
+                <button class="zoom-trigger" type="button">Full resolution ↗</button>
+              </div>
+              <div class="figure-canvas">
+                <img src="assets/figures/cocograph_sampling.png" alt="CoCoGraph collaborative graph diffusion sampling diagram" />
+              </div>
+              <p class="figure-caption">
+                <strong>Fig. 3.3.</strong> Starting from a random valid graph matching C<sub>21</sub>H<sub>30</sub>N<sub>4</sub>O<sub>3</sub>S, the diffusion and time networks iterate double edge swaps and select the state with minimum estimated noise <em>t</em>.
+              </p>
+            </div>
+          </article>
+
+          <!-- ========== 02: CoCoGraph-RL ========== -->
+          <article class="work-entry">
+            <div>
+              <div class="work-meta">
+                <span class="work-num">02</span>
+                <span class="work-venue">Manuscript in Preparation · PhD Ch. 4</span>
+                <span>First Author</span>
+              </div>
+              <h3 class="work-title">CoCoGraph-RL: Reward Modeling &amp; GRPO from Chemists' Judgements</h3>
+              <p class="work-summary">
+                Deployed a Dockerized Django platform to run a blinded Turing-like test where <strong>217 organic chemists</strong> distinguished real molecules from generated same-formula isomers across <strong>4,538 judgements</strong>. Using that corpus, I trained a dual-head GNN reward model (Bradley–Terry human preference loss plus a real-vs-generated discriminator head to counter reward hacking) and post-trained CoCoGraph via <strong>GRPO</strong> with group similarity and KL penalties.
+              </p>
+
+              <table class="metrics-table" aria-label="CoCoGraph-RL metrics">
+                <tr><th>Blind evaluation corpus</th><td>4,538 judgements (217 chemists)</td></tr>
+                <tr><th>GuacaMol KL divergence</th><td>97.3% after GRPO alignment</td></tr>
+                <tr><th>Expert detectability (Turing test)</th><td>62% → 57% (closer to 50% chance)</td></tr>
+              </table>
+
+              <div class="work-stack">GRPO · Bradley–Terry Reward Model · Anti-Reward Hacking · PyTorch · Docker + Django</div>
+
+              <div class="work-links">
+                <a href="https://cocograph.seeslab.net" target="_blank" rel="noopener noreferrer" class="text-link accent">Evaluation Platform ↗</a>
+                <span class="mono" style="color: var(--ink-muted)">Corpus &amp; code releasing with paper</span>
+              </div>
+            </div>
+
+            <div class="figure-stage" data-plate>
+              <div class="figure-bar">
+                <span class="fig-label">Fig. 4.1 — End-to-end RLHF / GRPO alignment loop</span>
+                <button class="zoom-trigger" type="button">Full resolution ↗</button>
+              </div>
+              <div class="figure-canvas">
+                <img src="assets/figures/cocograph_rl_overview.png"
+                  alt="CoCoGraph-RL pipeline from Turing-like test to dual-head reward model and GRPO"
+                  data-title="Fig. 4.1 — From chemists' judgements to a GRPO-aligned molecular generator"
+                  data-caption="(a) 4,538 blinded chemist judgements; (b) dual-head GNN reward combining human preference and discriminator heads; (c) four-rollout GRPO updates with diversity and KL penalties; (d) lower JS distances to PubChem and reduced expert detectability in the second Turing-like test."
+                  loading="lazy" />
+              </div>
+              <p class="figure-caption">
+                <strong>Fig. 4.1.</strong> Full alignment cycle: blinded human corpus → dual-head reward against reward hacking → four-rollout GRPO updates → second blinded evaluation with chemists.
+              </p>
+            </div>
+          </article>
+
+          <!-- ========== 03: QuadCoMS & De Novo MS/MS ========== -->
+          <article class="work-entry">
+            <div>
+              <div class="work-meta">
+                <span class="work-num">03</span>
+                <span class="work-venue">AI4Science 2026 · Manuscript in Prep</span>
+                <span>First Author</span>
+              </div>
+              <h3 class="work-title">QuadCoMS &amp; Conditioned De Novo MS/MS Reconstruction</h3>
+              <p class="work-summary">
+                A four-branch contrastive framework aligning 2D molecular graphs, Morgan fingerprints, merged MS/MS spectra, and single spectra in a shared 512-D space using <strong><em>m/z</em> peak tokenization</strong> without subformula annotation and asymmetric inference fusion. I also characterized the molecule-spectrum <strong>modality gap</strong> geometrically (closed-form Procrustes alignment) and conditioned CoCoGraph with beam search plus a fingerprint probe against cosine hacking for <em>de novo</em> structure elucidation.
+              </p>
+
+              <table class="metrics-table" aria-label="QuadCoMS metrics">
+                <tr><th>MassSpecGym (2,787 test mols)</th><td>Contrastive SOTA (beats FLARE)</td></tr>
+                <tr><th>Formula-constrained retrieval</th><td>R@1 25.9% · R@5 53.8% · R@20 78.4%</td></tr>
+                <tr><th>De novo exact match (oracle / spec)</th><td>~50% oracle · 17% top-1 / 32% top-10</td></tr>
+              </table>
+
+              <div class="work-stack">4-View InfoNCE · Spectrum Transformers · Procrustes Alignment · Beam Search · MassSpecGym</div>
+
+              <div class="work-links">
+                <a href="https://doi.org/10.1093/bib/bbag054" target="_blank" rel="noopener noreferrer" class="text-link">Related: ChemEmbed (Brief. Bioinform.) ↗</a>
+              </div>
+            </div>
+
+            <div class="figure-stage" data-plate>
+              <div class="figure-bar">
+                <div class="fig-tabs">
+                  <button class="fig-tab active" type="button"
+                    data-src="assets/figures/quadcoms_overview.png"
+                    data-title="Fig. 5.1 — QuadCoMS four-branch contrastive framework"
+                    data-caption="Four encoders (GNN, fingerprint MLP, merged-spectrum Transformer, single-spectrum Transformer) optimized with six pairwise InfoNCE terms and fused asymmetrically at retrieval.">
+                    4-View Contrastive
+                  </button>
+                  <button class="fig-tab" type="button"
+                    data-src="assets/figures/quadcoms_modality_gap.png"
+                    data-title="Fig. 5.6 — Modality gap and Procrustes alignment in 512-D space"
+                    data-caption="UMAP projections of raw 512-D embeddings show separated modality clusters that align cleanly after deterministic Procrustes projection and multi-view fusion.">
+                    Modality Gap
+                  </button>
+                  <button class="fig-tab" type="button"
+                    data-src="assets/figures/denovo_reconstruction.png"
+                    data-title="Fig. 7.1 — Conditioned CoCoGraph + beam search for de novo reconstruction"
+                    data-caption="Conditioning CoCoGraph on frozen QuadCoMS embeddings with beam search (4 best + 6 explorers per step) for de novo isomer reconstruction from MS/MS spectra.">
+                    De Novo Beam Search
+                  </button>
+                </div>
+                <button class="zoom-trigger" type="button">Full resolution ↗</button>
+              </div>
+              <div class="figure-canvas">
+                <img src="assets/figures/quadcoms_overview.png" alt="QuadCoMS four-branch contrastive learning architecture" loading="lazy" />
+              </div>
+              <p class="figure-caption">
+                <strong>Fig. 5.1.</strong> Four views of each compound aligned via six pairwise InfoNCE terms and fused asymmetrically at inference for formula-constrained retrieval across up to 256 isomers.
+              </p>
+            </div>
+          </article>
+
+          <!-- ========== 04: Working Fluids & Masked Inpainting ========== -->
+          <article class="work-entry">
+            <div>
+              <div class="work-meta">
+                <span class="work-num">04</span>
+                <span class="work-venue">Chemical Engineering Journal (2026)</span>
+                <span>First Author</span>
+              </div>
+              <h3 class="work-title">AI-Driven Working Fluids Discovery &amp; Masked Inpainting</h3>
+              <p class="work-summary">
+                Full computational discovery workflow connecting generative models to process-level thermodynamics. Combined leave-one-out validated descriptor profiling, screening over <strong>8.2M generated molecules</strong>, fixed-formula generation, and <strong>scaffold-preserving masked inpainting</strong> (illustrated on paracetamol). Joint validation with URV's thermodynamics group via molecular dynamics, SAFT EoS, and COSMO-RS identified a promising high-temperature heat-pump working fluid.
+              </p>
+
+              <table class="metrics-table" aria-label="Working fluids metrics">
+                <tr><th>Search space screened</th><td>8.2M generated + formula-fixed</td></tr>
+                <tr><th>Physics validation</th><td>5 candidates (MD · SAFT EoS · COSMO-RS)</td></tr>
+                <tr><th>Outcome</th><td>1 lead high-T heat-pump working fluid</td></tr>
+              </table>
+
+              <div class="work-stack">Descriptor Profiling · Masked Graph Inpainting · Leave-One-Out CV · RDKit</div>
+
+              <div class="work-links">
+                <a href="https://doi.org/10.1016/j.cej.2026.183129" target="_blank" rel="noopener noreferrer" class="text-link accent">Paper ↗</a>
+                <a href="https://github.com/seeslab/refrigerant-screening-workflow" target="_blank" rel="noopener noreferrer" class="text-link">GitHub Workflow ↗</a>
+              </div>
+            </div>
+
+            <div class="figure-stage" data-plate>
+              <div class="figure-bar">
+                <div class="fig-tabs">
+                  <button class="fig-tab active" type="button"
+                    data-src="assets/figures/working_fluids_workflow.png"
+                    data-title="Fig. 6.4 — Generative design and thermodynamic evaluation of working fluids (CEJ, 2026)"
+                    data-caption="Three-step discovery workflow: target physicochemical profiling, multi-source generation and screening (Types I–III), and thermodynamic validation via MD, SAFT EoS, and COSMO-RS.">
+                    Working Fluids Pipeline
+                  </button>
+                  <button class="fig-tab" type="button"
+                    data-src="assets/figures/paracetamol_inpainting.png"
+                    data-title="Fig. 6.2 — Scaffold-preserving masked molecular inpainting on paracetamol"
+                    data-caption="Freezing scaffold bonds (p = 0) while CoCoGraph performs constrained double edge swaps strictly across the attached fragment graph.">
+                    Masked Inpainting
+                  </button>
+                </div>
+                <button class="zoom-trigger" type="button">Full resolution ↗</button>
+              </div>
+              <div class="figure-canvas">
+                <img src="assets/figures/working_fluids_workflow.png" alt="Working fluids screening and thermodynamic validation workflow" loading="lazy" />
+              </div>
+              <p class="figure-caption">
+                <strong>Fig. 6.4.</strong> Three-stage pipeline from target descriptor profile through CoCoGraph screening/generation to MD, SAFT EoS, and COSMO-RS heat-pump evaluation.
+              </p>
+            </div>
+          </article>
+
+          <!-- ========== 05: Conversational Multi-Agent Platform & SFT ========== -->
+          <article class="work-entry">
+            <div>
+              <div class="work-meta">
+                <span class="work-num">05</span>
+                <span class="work-venue">Systems Engineering · Agentic AI &amp; SFT</span>
+              </div>
+              <h3 class="work-title">Decoupled Multi-Agent Chemistry Platform &amp; Tool-Calling SFT</h3>
+              <p class="work-summary">
+                Engineered a bilingual (EN/ES) conversational interface over CoCoGraph designed around reliability for a small local model (<strong>Qwen3.5-4B</strong>). A FastAPI + SSE frontend communicates with a primary <strong>LangGraph orchestrator</strong> (7 scientific tools) that delegates multi-round property search to a second iterative optimization sub-agent (up to 6 rounds with early stopping), decoupled over HTTP from a GPU Docker container serving CoCoGraph. Code-level guardrails repair malformed small-model tool calls, chain post-tool steps deterministically, and render SMILES and metrics directly from JSON. Paired with supervised fine-tuning (SFT) of a small open-weight LLM for tool calling and full <strong>Langfuse</strong> tracing.
+              </p>
+
+              <table class="metrics-table" aria-label="Multi-agent system specifications">
+                <tr><th>Orchestration</th><td>2 LangGraph graphs · 7 chemistry tools</td></tr>
+                <tr><th>Reliability architecture</th><td>Deterministic JSON rendering · code guardrails</td></tr>
+                <tr><th>Model &amp; post-training</th><td>Local Qwen3.5-4B · tool-calling SFT · Langfuse</td></tr>
+              </table>
+
+              <div class="work-stack">LangGraph · FastAPI + SSE · RDKit SVG · SQLite · PubChem · Docker GPU Isolation · SFT</div>
+            </div>
+
+            <div class="figure-stage">
+              <div class="figure-bar">
+                <span class="fig-label">Schematic 05 — Decoupled CPU/GPU multi-agent runtime</span>
+                <span class="fig-label">FastAPI · LangGraph · Docker</span>
+              </div>
+              <div class="schematic-canvas">
+                <!-- Print-grade monochrome + cobalt systems schematic -->
+                <svg viewBox="0 0 640 340" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Decoupled multi-agent chemistry runtime schematic">
+                  <defs>
+                    <marker id="arrow-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="currentColor" opacity="0.65"/>
+                    </marker>
+                    <marker id="arrow-acc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--accent)"/>
+                    </marker>
+                  </defs>
+
+                  <!-- Service Boundary Labels -->
+                  <text x="16" y="18" fill="var(--ink-muted)" font-family="IBM Plex Mono, monospace" font-size="9.5" letter-spacing="0.06em">CPU APPLICATION LAYER</text>
+                  <line x1="16" y1="242" x2="624" y2="242" stroke="var(--border-strong)" stroke-dasharray="4 4"/>
+                  <text x="16" y="258" fill="var(--accent)" font-family="IBM Plex Mono, monospace" font-size="9.5" letter-spacing="0.06em">GPU MICROSERVICE (HTTP /generate)</text>
+
+                  <!-- FastAPI UI -->
+                  <rect x="16" y="30" width="168" height="78" rx="4" fill="var(--bg)" stroke="var(--border-strong)" stroke-width="1.2"/>
+                  <text x="28" y="50" fill="var(--ink-muted)" font-family="IBM Plex Mono, monospace" font-size="9.5">CLIENT · FASTAPI / SSE</text>
+                  <text x="28" y="69" fill="var(--ink)" font-family="Inter, sans-serif" font-size="12.5" font-weight="600">Bilingual Web UI</text>
+                  <text x="28" y="88" fill="var(--ink-secondary)" font-family="Inter, sans-serif" font-size="10.5">RDKit SVG · JSON metrics</text>
+
+                  <!-- Main LangGraph -->
+                  <rect x="218" y="30" width="236" height="94" rx="4" fill="var(--bg)" stroke="var(--accent)" stroke-width="1.4"/>
+                  <text x="230" y="50" fill="var(--accent)" font-family="IBM Plex Mono, monospace" font-size="9.5" font-weight="500">LANGGRAPH #1 · ORCHESTRATOR</text>
+                  <text x="230" y="69" fill="var(--ink)" font-family="Inter, sans-serif" font-size="12.5" font-weight="600">Local Qwen3.5-4B (+ Tool SFT)</text>
+                  <text x="230" y="88" fill="var(--ink-secondary)" font-family="Inter, sans-serif" font-size="10.5">Code guardrails &amp; call repair</text>
+                  <text x="230" y="105" fill="var(--ink-secondary)" font-family="Inter, sans-serif" font-size="10.5">Deterministic after_tools chaining</text>
+
+                  <!-- Langfuse -->
+                  <rect x="486" y="30" width="138" height="78" rx="4" fill="var(--bg)" stroke="var(--border-strong)" stroke-width="1.2"/>
+                  <text x="498" y="50" fill="var(--ink-muted)" font-family="IBM Plex Mono, monospace" font-size="9.5">OBSERVABILITY</text>
+                  <text x="498" y="69" fill="var(--ink)" font-family="Inter, sans-serif" font-size="12.5" font-weight="600">Langfuse</text>
+                  <text x="498" y="88" fill="var(--ink-secondary)" font-family="Inter, sans-serif" font-size="10.5">Full trace &amp; evals</text>
+
+                  <!-- 7 Chemistry Tools -->
+                  <rect x="16" y="150" width="286" height="72" rx="4" fill="var(--bg)" stroke="var(--border-strong)" stroke-width="1.2"/>
+                  <text x="28" y="170" fill="var(--ink-muted)" font-family="IBM Plex Mono, monospace" font-size="9.5">7 SCIENTIFIC TOOLS (DETERMINISTIC)</text>
+                  <text x="28" y="190" fill="var(--ink)" font-family="Inter, sans-serif" font-size="11.5">RDKit validation &amp; descriptors · SQLite catalog</text>
+                  <text x="28" y="207" fill="var(--ink-secondary)" font-family="Inter, sans-serif" font-size="11">PubChem + Wikipedia fallback · /generate client</text>
+
+                  <!-- Sub-Agent -->
+                  <rect x="330" y="150" width="294" height="72" rx="4" fill="var(--bg)" stroke="var(--border-strong)" stroke-width="1.2"/>
+                  <text x="342" y="170" fill="var(--accent)" font-family="IBM Plex Mono, monospace" font-size="9.5">LANGGRAPH #2 · OPTIMIZATION SUB-AGENT</text>
+                  <text x="342" y="190" fill="var(--ink)" font-family="Inter, sans-serif" font-size="11.5" font-weight="600">Iterative Batch Optimization Loop</text>
+                  <text x="342" y="207" fill="var(--ink-secondary)" font-family="Inter, sans-serif" font-size="11">Up to 6 rounds · property scoring · early stopping</text>
+
+                  <!-- GPU Microservice -->
+                  <rect x="120" y="270" width="400" height="56" rx="4" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.4"/>
+                  <text x="136" y="292" fill="var(--accent)" font-family="IBM Plex Mono, monospace" font-size="9.5" font-weight="500">DOCKER GPU CONTAINER · PYTORCH INFERENCE</text>
+                  <text x="136" y="311" fill="var(--ink)" font-family="Inter, sans-serif" font-size="12.5" font-weight="600">CoCoGraph Constrained Diffusion Server</text>
+
+                  <!-- Connectors -->
+                  <line x1="184" y1="69" x2="214" y2="69" stroke="currentColor" stroke-opacity="0.65" stroke-width="1.3" marker-end="url(#arrow-ink)"/>
+                  <line x1="454" y1="69" x2="482" y2="69" stroke="currentColor" stroke-opacity="0.5" stroke-width="1.2" stroke-dasharray="3 3" marker-end="url(#arrow-ink)"/>
+                  <path d="M 288 124 L 288 137 L 158 137 L 158 146" stroke="currentColor" stroke-opacity="0.65" stroke-width="1.3" marker-end="url(#arrow-ink)"/>
+                  <path d="M 380 124 L 380 137 L 474 137 L 474 146" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arrow-acc)"/>
+                  <path d="M 272 222 L 272 266" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arrow-acc)"/>
+                  <path d="M 412 222 L 412 266" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arrow-acc)"/>
+                </svg>
+              </div>
+              <p class="figure-caption">
+                <strong>Schematic 05.</strong> Separation of concerns between conversation/guardrails (CPU) and molecular graph diffusion (isolated GPU service), ensuring zero hallucinated SMILES or numerical properties.
+              </p>
+            </div>
+          </article>
+
+          <!-- ========== 06: Real-Time Clinical AI in ICU ========== -->
+          <article class="work-entry">
+            <div>
+              <div class="work-meta">
+                <span class="work-num">06</span>
+                <span class="work-venue">Hospital Universitari Joan XXIII · 2019–2023</span>
+                <span>Production MLOps</span>
+              </div>
+              <h3 class="work-title">Real-Time Clinical AI Platform in an Intensive Care Unit</h3>
+              <p class="work-summary">
+                Built, containerized, and operated real-time clinical decision support tools on private hospital servers, used daily by <strong>20 to 30 ICU physicians</strong>. Led the mechanical-ventilation AI project autonomously for 18 months: modified-state LSTM models predicting mechanical power to mitigate ventilator-induced lung injury (<em>IJMI</em>, 2024, co-first author), COVID-19 phenotyping (<em>Critical Care</em>, 2021; Best ICU Paper in Spain), and US/EU sepsis cohorts with <strong>MIT</strong> (<em>Scientific Reports</em>, 2021, second author).
+              </p>
+
+              <table class="metrics-table" aria-label="Clinical ICU production metrics">
+                <tr><th>Production runtime</th><td>3.5 years · 20–30 intensivists daily</td></tr>
+                <tr><th>MLOps governance</th><td>Monthly retraining · pre-prod clinical gates</td></tr>
+                <tr><th>Scientific output</th><td>9 peer-reviewed papers · MIT collaboration</td></tr>
+              </table>
+
+              <div class="work-stack">Docker · Django Full Stack · LSTM · SNOMED / ICD · Neo4j · Star-Schema EHR DW</div>
+
+              <div class="work-links">
+                <a href="https://doi.org/10.1016/j.ijmedinf.2024.105511" target="_blank" rel="noopener noreferrer" class="text-link accent">IJMI 2024 ↗</a>
+                <a href="https://doi.org/10.1186/s13054-021-03485-w" target="_blank" rel="noopener noreferrer" class="text-link">Critical Care 2021 ↗</a>
+                <a href="https://doi.org/10.1038/s41598-021-99466-8" target="_blank" rel="noopener noreferrer" class="text-link">MIT Collab ↗</a>
+              </div>
+            </div>
+
+            <div class="figure-stage">
+              <div class="figure-bar">
+                <span class="fig-label">Schematic 06 — On-premise hospital MLOps lifecycle</span>
+                <span class="fig-label">IISPV · ICS · Private Cloud</span>
+              </div>
+              <div class="schematic-canvas">
+                <svg viewBox="0 0 640 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="On-premise hospital ICU MLOps lifecycle schematic">
+                  <defs>
+                    <marker id="arr-icu-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="currentColor" opacity="0.65"/>
+                    </marker>
+                    <marker id="arr-icu-acc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="var(--accent)"/>
+                    </marker>
+                  </defs>
+
+                  <!-- Step 1 -->
+                  <rect x="16" y="24" width="182" height="104" rx="4" fill="var(--bg)" stroke="var(--border-strong)" stroke-width="1.2"/>
+                  <text x="28" y="45" fill="var(--ink-muted)" font-family="IBM Plex Mono, monospace" font-size="9.5">01 · DATA WAREHOUSE</text>
+                  <text x="28" y="65" fill="var(--ink)" font-family="Inter, sans-serif" font-size="12.5" font-weight="600">ICU EHR Star Schema</text>
+                  <text x="28" y="85" fill="var(--ink-secondary)" font-family="Inter, sans-serif" font-size="10.5">SNOMED &amp; ICD coding</text>
+                  <text x="28" y="103" fill="var(--ink-secondary)" font-family="Inter, sans-serif" font-size="10.5">Neo4j knowledge graph</text>
+
+                  <!-- Step 2 -->
+                  <rect x="228" y="24" width="184" height="104" rx="4" fill="var(--bg)" stroke="var(--accent)" stroke-width="1.4"/>
+                  <text x="240" y="45" fill="var(--accent)" font-family="IBM Plex Mono, monospace" font-size="9.5" font-weight="500">02 · PREDICTIVE CORE</text>
+                  <text x="240" y="65" fill="var(--ink)" font-family="Inter, sans-serif" font-size="12.5" font-weight="600">Real-Time ML Models</text>
+                  <text x="240" y="85" fill="var(--ink-secondary)" font-family="Inter, sans-serif" font-size="10.5">Modified-state LSTM (VILI)</text>
+                  <text x="240" y="103" fill="var(--ink-secondary)" font-family="Inter, sans-serif" font-size="10.5">COVID-19 &amp; sepsis risk</text>
+
+                  <!-- Step 3 -->
+                  <rect x="442" y="24" width="182" height="104" rx="4" fill="var(--bg)" stroke="var(--border-strong)" stroke-width="1.2"/>
+                  <text x="454" y="45" fill="var(--ink-muted)" font-family="IBM Plex Mono, monospace" font-size="9.5">03 · BEDSIDE PLATFORM</text>
+                  <text x="454" y="65" fill="var(--ink)" font-family="Inter, sans-serif" font-size="12.5" font-weight="600">Docker + Django App</text>
+                  <text x="454" y="85" fill="var(--ink-secondary)" font-family="Inter, sans-serif" font-size="10.5">Dynamic ICU ward maps</text>
+                  <text x="454" y="103" fill="var(--accent)" font-family="IBM Plex Mono, monospace" font-size="9.5">20–30 physicians / day</text>
+
+                  <!-- Step 4 Governance Loop -->
+                  <rect x="52" y="182" width="536" height="90" rx="4" fill="var(--surface-subtle)" stroke="var(--border-strong)" stroke-width="1.2"/>
+                  <text x="70" y="205" fill="var(--ink-muted)" font-family="IBM Plex Mono, monospace" font-size="9.5">04 · CONTINUOUS MLOPS &amp; CLINICAL VALIDATION</text>
+                  <text x="70" y="227" fill="var(--ink)" font-family="Inter, sans-serif" font-size="12.5" font-weight="600">Monthly Retraining · Pre-Production Clinical Gates · Versioning</text>
+                  <text x="70" y="248" fill="var(--ink-secondary)" font-family="Inter, sans-serif" font-size="10.5">Pipeline failure monitoring · translating clinician hypotheses into model logic</text>
+
+                  <!-- Forward Arrows -->
+                  <line x1="198" y1="76" x2="224" y2="76" stroke="currentColor" stroke-opacity="0.65" stroke-width="1.3" marker-end="url(#arr-icu-ink)"/>
+                  <line x1="412" y1="76" x2="438" y2="76" stroke="currentColor" stroke-opacity="0.65" stroke-width="1.3" marker-end="url(#arr-icu-ink)"/>
+
+                  <!-- Feedback Loop -->
+                  <path d="M 533 128 L 533 156 L 498 156 L 498 178" stroke="var(--accent)" stroke-width="1.3" marker-end="url(#arr-icu-acc)"/>
+                  <path d="M 142 182 L 142 156 L 320 156 L 320 132" stroke="var(--accent)" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#arr-icu-acc)"/>
+                </svg>
+              </div>
+              <p class="figure-caption">
+                <strong>Schematic 06.</strong> Full-lifecycle on-premise hospital MLOps: turning clinical judgement and structured EHR data into live decision support with monthly revalidation.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== PUBLICATIONS ======================== -->
+    <section id="publications" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">03 / Publications</div>
+          <div>
+            <h2 class="section-title">Peer-reviewed articles &amp; manuscripts.</h2>
+            <p class="section-desc">
+              Complete record across molecular generative AI, metabolomics, and intensive care medicine.
+            </p>
+          </div>
+        </div>
+
+        <div class="pub-toolbar">
+          <div class="pub-filters" role="group" aria-label="Filter publications">
+            <button class="pub-filter active" data-filter="all" type="button">All (14)</button>
+            <button class="pub-filter" data-filter="chem" type="button">AI for Chemistry (5)</button>
+            <button class="pub-filter" data-filter="clinical" type="button">Clinical AI &amp; ICU (9)</button>
+            <button class="pub-filter" data-filter="lead" type="button">First / Co-First (7)</button>
+          </div>
+          <div class="pub-metrics-inline">
+            Google Scholar (Dec 2026): <strong>341 citations</strong> · <strong>h-index 9</strong> · <strong>i10-index 7</strong>
+          </div>
+        </div>
+
+        <div class="pub-subhead" id="pub-sub-published">Published Journal Articles (12)</div>
+        <div class="pub-table" id="published-list">
+
+          <div class="pub-row" data-domain="chem" data-lead="true">
+            <div class="pub-yr">2026</div>
+            <div>
+              <div class="pub-title">A collaborative constrained graph diffusion model for the generation of realistic synthetic molecules</div>
+              <div class="pub-meta">
+                Ruiz-Botella, M., Sales-Pardo, M. &amp; Guimerà, R. · <em>Nature Machine Intelligence</em>, 8, 749–763
+                <span class="pub-role">First author</span>
+              </div>
+            </div>
+            <div class="pub-link"><a href="https://doi.org/10.1038/s42256-026-01229-5" target="_blank" rel="noopener noreferrer">DOI ↗</a></div>
+          </div>
+
+          <div class="pub-row" data-domain="chem" data-lead="true">
+            <div class="pub-yr">2026</div>
+            <div>
+              <div class="pub-title">From molecular generation to process-relevant performance: AI-driven identification of novel working fluids</div>
+              <div class="pub-meta">
+                Ruiz-Botella, M., Eusébio, T. M., Sales-Pardo, M., Guimerà, R., Rodríguez-Reartes, S. B. &amp; Llovell, F. · <em>Chemical Engineering Journal</em>, 550, 183129
+                <span class="pub-role">First author</span>
+              </div>
+            </div>
+            <div class="pub-link"><a href="https://doi.org/10.1016/j.cej.2026.183129" target="_blank" rel="noopener noreferrer">DOI ↗</a></div>
+          </div>
+
+          <div class="pub-row" data-domain="chem" data-lead="false">
+            <div class="pub-yr">2026</div>
+            <div>
+              <div class="pub-title">ChemEmbed: a deep learning framework for metabolite identification using enhanced MS/MS data and multidimensional molecular embeddings</div>
+              <div class="pub-meta">
+                Faizan-Khan, M., Giné, R., Badia, J. M., Pérez-Ribera, M., Ruiz-Botella, M. et al. · <em>Briefings in Bioinformatics</em>, 27(1), bbag054
+              </div>
+            </div>
+            <div class="pub-link"><a href="https://doi.org/10.1093/bib/bbag054" target="_blank" rel="noopener noreferrer">DOI ↗</a></div>
+          </div>
+
+          <div class="pub-row" data-domain="clinical" data-lead="true">
+            <div class="pub-yr">2024</div>
+            <div>
+              <div class="pub-title">Advancing ICU patient care with a real-time predictive model for mechanical power to mitigate VILI</div>
+              <div class="pub-meta">
+                <em>International Journal of Medical Informatics</em>, 189, 105511
+                <span class="pub-role">Co-first author</span>
+              </div>
+            </div>
+            <div class="pub-link"><a href="https://doi.org/10.1016/j.ijmedinf.2024.105511" target="_blank" rel="noopener noreferrer">DOI ↗</a></div>
+          </div>
+
+          <div class="pub-row" data-domain="clinical" data-lead="true">
+            <div class="pub-yr">2024</div>
+            <div>
+              <div class="pub-title">Impact of mechanical power on ICU mortality in ventilated critically ill patients: a retrospective study with continuous real-life data</div>
+              <div class="pub-meta">
+                <em>European Journal of Medical Research</em>, 29(1), 491
+                <span class="pub-role">Co-first author</span>
+              </div>
+            </div>
+            <div class="pub-link"><a href="https://doi.org/10.1186/s40001-024-02082-1" target="_blank" rel="noopener noreferrer">DOI ↗</a></div>
+          </div>
+
+          <div class="pub-row" data-domain="clinical" data-lead="true">
+            <div class="pub-yr">2023</div>
+            <div>
+              <div class="pub-title">A differential therapeutic consideration for use of corticosteroids according to established COVID-19 clinical phenotypes in critically ill patients</div>
+              <div class="pub-meta">
+                <em>Medicina Intensiva (English Edition)</em>, 47(1), 23–33
+                <span class="pub-role">Co-first author</span>
+              </div>
+            </div>
+            <div class="pub-link">Journal</div>
+          </div>
+
+          <div class="pub-row" data-domain="clinical" data-lead="false">
+            <div class="pub-yr">2022</div>
+            <div>
+              <div class="pub-title">Secondary use of data extracted from a clinical information system to assess the adherence of tidal volume and its impact on outcomes</div>
+              <div class="pub-meta">
+                <em>Medicina Intensiva</em>, 46(11), 619–629 · Second author
+              </div>
+            </div>
+            <div class="pub-link">Journal</div>
+          </div>
+
+          <div class="pub-row" data-domain="clinical" data-lead="false">
+            <div class="pub-yr">2021</div>
+            <div>
+              <div class="pub-title">Deploying unsupervised clustering analysis to derive clinical phenotypes and risk factors associated with mortality risk in 2022 critically ill patients with COVID-19 in Spain</div>
+              <div class="pub-meta">
+                <em>Critical Care</em>, 25(1), 63
+                <span class="pub-distinction">Best ICU Paper in Spain (SEMICYUC)</span>
+              </div>
+            </div>
+            <div class="pub-link"><a href="https://doi.org/10.1186/s13054-021-03485-w" target="_blank" rel="noopener noreferrer">DOI ↗</a></div>
+          </div>
+
+          <div class="pub-row" data-domain="clinical" data-lead="false">
+            <div class="pub-yr">2021</div>
+            <div>
+              <div class="pub-title">Understanding critically ill sepsis patients with normal serum lactate levels: results from US and European ICU cohorts</div>
+              <div class="pub-meta">
+                <em>Scientific Reports</em>, 11(1), 20076 · Second author
+                <span class="pub-distinction">MIT Collaboration</span>
+              </div>
+            </div>
+            <div class="pub-link"><a href="https://doi.org/10.1038/s41598-021-99466-8" target="_blank" rel="noopener noreferrer">DOI ↗</a></div>
+          </div>
+
+          <div class="pub-row" data-domain="clinical" data-lead="false">
+            <div class="pub-yr">2021</div>
+            <div>
+              <div class="pub-title">Spanish Influenza Score (SIS): Usefulness of machine learning in the development of an early mortality prediction score in severe influenza</div>
+              <div class="pub-meta"><em>Medicina Intensiva</em>, 45(2), 69–79</div>
+            </div>
+            <div class="pub-link"><a href="https://doi.org/10.1016/j.medine.2020.05.009" target="_blank" rel="noopener noreferrer">DOI ↗</a></div>
+          </div>
+
+          <div class="pub-row" data-domain="clinical" data-lead="false">
+            <div class="pub-yr">2021</div>
+            <div>
+              <div class="pub-title">Corticosteroid treatment and mortality in mechanically ventilated COVID-19-associated acute respiratory distress syndrome (ARDS) patients: a multicentre cohort study</div>
+              <div class="pub-meta"><em>Annals of Intensive Care</em>, 11(1), 159</div>
+            </div>
+            <div class="pub-link">Journal</div>
+          </div>
+
+          <div class="pub-row" data-domain="clinical" data-lead="false">
+            <div class="pub-yr">2020</div>
+            <div>
+              <div class="pub-title">Severe SARS-CoV-2 coronavirus infection: experience in a tertiary hospital with COVID-19 patients during the pandemic</div>
+              <div class="pub-meta"><em>Medicina Intensiva</em>, 44(9), 525–533</div>
+            </div>
+            <div class="pub-link"><a href="https://doi.org/10.1016/j.medin.2020.08.006" target="_blank" rel="noopener noreferrer">DOI ↗</a></div>
+          </div>
+        </div>
+
+        <div class="pub-subhead" id="pub-sub-prep">Manuscripts in Preparation — PhD Thesis Chapters (2)</div>
+        <div class="pub-table" id="prep-list">
+          <div class="pub-row" data-domain="chem" data-lead="true">
+            <div class="pub-yr">In Prep</div>
+            <div>
+              <div class="pub-title">A four-branch contrastive learning framework for metabolite identification from tandem mass spectra (QuadCoMS)</div>
+              <div class="pub-meta">
+                Ruiz-Botella, M., Capellades, J., Giné, R., Yanes, Ó., Sales-Pardo, M. &amp; Guimerà, R.
+                <span class="pub-role">First author</span>
+                <span class="pub-distinction">Prior work accepted at AI4Science 2026</span>
+              </div>
+            </div>
+            <div class="pub-link">Ch. 5 &amp; 7</div>
+          </div>
+
+          <div class="pub-row" data-domain="chem" data-lead="true">
+            <div class="pub-yr">In Prep</div>
+            <div>
+              <div class="pub-title">Learning a reward from chemists' judgements to generate more realistic molecules (CoCoGraph-RL)</div>
+              <div class="pub-meta">
+                Ruiz-Botella, M., Sales-Pardo, M. &amp; Guimerà, R. · 4,538 blinded judgements + GRPO
+                <span class="pub-role">First author</span>
+              </div>
+            </div>
+            <div class="pub-link">Ch. 4</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== STACK, TEACHING & HONORS ======================== -->
+    <section id="index" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">04 / Technical Index</div>
+          <div>
+            <h2 class="section-title">Stack, teaching, talks, and honors.</h2>
+          </div>
+        </div>
+
+        <div class="index-grid">
+          <div class="index-block">
+            <h3>Technical Stack</h3>
+            <div class="def-list">
+              <div class="def-row">
+                <div class="def-key">Molecular &amp; ML</div>
+                <div class="def-val">Graph Neural Networks (GNNs), Constrained Diffusion, Contrastive Learning (InfoNCE / CLIP), RLHF &amp; GRPO, Transformers, SFT / LoRA, Reward Modeling, Beam Search, LSTM, RDKit, Cheminformatics.</div>
+              </div>
+              <div class="def-row">
+                <div class="def-key">Engineering</div>
+                <div class="def-val">Python (7+ yrs), PyTorch, PyTorch Geometric, Hugging Face, Scikit-learn, LangGraph, Langfuse, FastAPI (REST / SSE), Django, Docker, SQL, SQLite, Neo4j, R, Git.</div>
+              </div>
+              <div class="def-row">
+                <div class="def-key">Compute &amp; Ops</div>
+                <div class="def-val">MareNostrum 5 HPC (Barcelona Supercomputing Center), GPU/CPU microservice isolation, on-premise hospital deployments, monthly retraining &amp; validation gates.</div>
+              </div>
+              <div class="def-row">
+                <div class="def-key">Domains</div>
+                <div class="def-val">Small-molecule discovery, drug-like chemical space, tandem mass spectrometry (MS/MS), working fluids &amp; physicochemical properties, critical care EHR (SNOMED / ICD).</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="index-block">
+            <h3>Teaching, Mentoring &amp; Courses</h3>
+            <div class="def-list">
+              <div class="def-row">
+                <div class="def-key">URV · Present</div>
+                <div class="def-val"><strong>Python Programming</strong> lecturer in the BSc in Biomedical Engineering.</div>
+              </div>
+              <div class="def-row">
+                <div class="def-key">URV · 2022–23</div>
+                <div class="def-val"><strong>Associate Lecturer</strong>, Operating Systems Fundamentals (50 engineering undergraduates).</div>
+              </div>
+              <div class="def-row">
+                <div class="def-key">Mentoring</div>
+                <div class="def-val">Supervised internships and BSc theses for <strong>3 undergraduate students</strong>.</div>
+              </div>
+              <div class="def-row">
+                <div class="def-key">UNIR Textbook</div>
+                <div class="def-val">Authored graduate course textbook on relational SQL databases and bioinformatics ontologies (SNOMED, Gene Ontology).</div>
+              </div>
+              <div class="def-row">
+                <div class="def-key">Short Courses</div>
+                <div class="def-val"><em>Building and Deploying LLMs</em> (BSC AI Factory, Jul 2026) · <em>Python &amp; Django Full Stack Bootcamp</em> (2020–21).</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="index-block">
+            <h3>Selected Talks</h3>
+            <div class="def-list">
+              <div class="def-row">
+                <div class="def-key">2026</div>
+                <div class="def-val">Oral presentations at <strong>AI4Science 2026</strong>, <strong>Mainframe Symposium on Molecules</strong>, and <strong>XIII Jornada de Complexitat</strong> (Blanes). Invited Data Scientist at <strong>InCa Datathon</strong> (ISCIII / WHO Europe / Ministry of Health).</div>
+              </div>
+              <div class="def-row">
+                <div class="def-key">2024 – 2025</div>
+                <div class="def-val">Oral presentations at <strong>NetSci 2025</strong> and <strong>EuroQSAR 2024</strong>.</div>
+              </div>
+              <div class="def-row">
+                <div class="def-key">2020 – 2023</div>
+                <div class="def-val"><strong>SEMICYUC National Congress</strong> (2022, 2023) · <strong>Milan Critical Care Datathon</strong> (2020).</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="index-block">
+            <h3>Awards &amp; Fellowships</h3>
+            <div class="def-list">
+              <div class="def-row">
+                <div class="def-key">2024</div>
+                <div class="def-val"><strong>Best Research Award</strong>, URV Chemical Engineering PhD Day.</div>
+              </div>
+              <div class="def-row">
+                <div class="def-key">2023</div>
+                <div class="def-val"><strong>Best Oral Communication</strong>, LVIII SEMICYUC National Congress · <strong>Martí Franquès / INVESTIGO PhD Fellowship</strong> (NextGenerationEU).</div>
+              </div>
+              <div class="def-row">
+                <div class="def-key">2021 – 2022</div>
+                <div class="def-val"><strong>Best ICU Research Paper in Spain</strong> (SEMICYUC) · Winner Tarragona Datathon · Finalist ESICM European Datathon (2021, 2022) · PERIS Grant (Generalitat de Catalunya).</div>
+              </div>
+              <div class="def-row">
+                <div class="def-key">2017 – 2019</div>
+                <div class="def-val"><strong>Runner-up, Spanish Ministry of Science Archimedes Awards</strong> (2019) · <strong>6th Worldwide</strong> in CASMI 2017 (33/45 metabolites identified).</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== CONTACT ======================== -->
+    <section id="contact" class="section" style="border-bottom: none;">
+      <div class="container">
+        <div class="contact-grid">
+          <div>
+            <div class="section-kicker" style="margin-bottom: 12px;">05 / Contact</div>
+            <h2 class="contact-lead">Available from January 2027 for AI Scientist and ML Research Engineer roles.</h2>
+            <p class="contact-copy">
+              PhD thesis submitted (defense 8 March 2027). Based in Barcelona and open to on-site, hybrid, and remote positions across Biotech, Pharma, Computational Chemistry, Materials, Healthtech, and AI research labs.
+            </p>
+            <div class="hero-links">
+              <a href="mailto:manuel.ruiz.botella@gmail.com" class="text-link accent">manuel.ruiz.botella@gmail.com ↗</a>
+              <button type="button" class="text-link copy-email-btn" data-email="manuel.ruiz.botella@gmail.com">Copy Address</button>
+            </div>
+          </div>
+
+          <div>
+            <table class="contact-table" aria-label="Direct links">
+              <tr><th>GitHub</th><td><a href="https://github.com/manurubo" target="_blank" rel="noopener noreferrer">github.com/manurubo ↗</a></td></tr>
+              <tr><th>LinkedIn</th><td><a href="https://linkedin.com/in/manuel-ruiz-botella-925177185" target="_blank" rel="noopener noreferrer">linkedin.com/in/manuel-ruiz-botella ↗</a></td></tr>
+              <tr><th>ORCID</th><td><a href="https://orcid.org/0000-0003-3531-3915" target="_blank" rel="noopener noreferrer">0000-0003-3531-3915 ↗</a></td></tr>
+              <tr><th>Live App</th><td><a href="https://cocograph.seeslab.net" target="_blank" rel="noopener noreferrer">cocograph.seeslab.net ↗</a></td></tr>
+              <tr><th>Open Data</th><td><a href="https://doi.org/10.5281/zenodo.18939448" target="_blank" rel="noopener noreferrer">Zenodo 8.2M Molecules ↗</a></td></tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>Manuel Ruiz Botella · Barcelona, Spain</span>
+      <span>Static HTML / CSS / JS · Updated December 2026</span>
+    </div>
+  </footer>
+
+  <!-- ======================== FULL-RES LIGHTBOX ======================== -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-shell">
+      <div class="lightbox-top">
+        <span id="lightbox-title">Figure Viewer</span>
+        <div class="lightbox-actions">
+          <button id="lb-prev" class="lb-btn" type="button" aria-label="Previous figure">← Prev</button>
+          <button id="lb-next" class="lb-btn" type="button" aria-label="Next figure">Next →</button>
+          <button id="lb-close" class="lb-btn" type="button">Close (Esc)</button>
+        </div>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+      <div id="lightbox-caption" class="lightbox-foot"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
